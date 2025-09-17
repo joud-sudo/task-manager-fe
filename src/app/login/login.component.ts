@@ -24,12 +24,10 @@ export class LoginComponent {
   onSubmit(): void {
     this.userService.login({ username: this.username, password: this.password }).subscribe(
       response => {
-        // Handle successful login, e.g., store token and navigate
         console.log('Login successful', response);
         this.router.navigate(['/dashboard']).then(r => console.log(r));
       },
       error => {
-        // Handle login error
         console.error('Login failed', error);
       }
     );

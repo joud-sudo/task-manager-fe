@@ -5,5 +5,5 @@ import { LoginComponent } from './login/login.component';
 export const routes: Routes = [
   { path: 'register', component: RegisterComponent },
   { path: 'login', component: LoginComponent },
-  { path: '', redirectTo: '/register', pathMatch: 'full' } // Default route
+  { path: '', redirectTo: '/register', pathMatch: 'full' }
 ];
